@@ -1,6 +1,6 @@
 {
 	"name": "typeomatica",
-	"version": "0.3.66",
+	"version": "0.3.67",
 	"description": "type logic against javascript metaprogramming",
 	"engines": {
 		"node": ">=22 <27"
@@ -101,6 +101,7 @@
 		"basic-ftp": "^6.2.4",
 		"glob": "^14.0.9",
 		"minimatch": "^11.0.10",
-		"cross-spawn": "^7.1.2"
+		"cross-spawn": "^7.1.2",
+		"css-what": "^8.1.0"
 	}
 }
